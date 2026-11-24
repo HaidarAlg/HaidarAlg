@@ -9,7 +9,7 @@ industrial carbon reduction, and the process engineering decisions underneath bo
 **Currently:** Process Engineering Intern at bp — plant-wide energy efficiency management.
 
 ### Experience
-- **bp** — Process Engineering Intern *(Jun 2026 – present)*
+- **bp** — Process Engineering Intern *(Jun 2026 – September 2026)*
 - **IChemE** — Student Ambassador *(Dec 2024 – present)*
 - **ShopQuick** — Project Manager, consulting *(Apr – May 2026)*
 - **Shell** — Systems Engineer Intern, scenario planning for industrial carbon waste reduction *(Dec 2025 – Jan 2026)*
