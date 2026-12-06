@@ -3,10 +3,9 @@
 Chemical Engineering student at the **University of Nottingham**, and a Student
 Ambassador for the **Institution of Chemical Engineers (IChemE)**.
 
-My work centres on the energy transition — plant-wide energy efficiency,
-industrial carbon reduction, and the process engineering decisions underneath both.
+I keep a private notebook for the plants I’ll build. It holds the designs worth repeating, the energy losses everyone else has grown used to, and the names of people I’d trust in the control room.
 
-**Currently:** Process Engineering Intern at bp — plant-wide energy efficiency management.
+**Currently:** Process Engineering Intern at bp, plant-wide energy efficiency management.
 
 ### Experience
 - **bp** — Process Engineering Intern *(Jun 2026 – September 2026)*
