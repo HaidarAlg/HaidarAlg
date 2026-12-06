@@ -1,17 +1,22 @@
-## Haidar Algifari
+# Haidar Algifari
 
-The next generation of industrial plants is mine to design.
+<br><br>
 
+<p align="center">
+  <strong>The next generation of industrial plants is mine to design.</strong>
+</p>
 
+<br><br>
 
-**Education**
-- University of Nottingham · BEng Chemical Engineering, final year
+### Education
 
-**Experience**
-- bp · Process Engineering Intern · Jun–Sep 2026
-- ShopQuick · Consulting Project Manager · Apr–May 2026
-- Shell · Systems Engineer Intern · Dec 2025–Jan 2026
-- IChemE · Student Ambassador · Dec 2024–present
+**University of Nottingham** · BEng Chemical Engineering, final year
 
-- Website: https://haidaralg.github.io
-- LinkedIn: https://www.linkedin.com/in/haidaralgifari/
+### Experience
+
+- **bp** · Process Engineering Intern · Jun–Sep 2026
+- **ShopQuick** · Consulting Project Manager · Apr–May 2026
+- **Shell** · Systems Engineer Intern · Dec 2025–Jan 2026
+- **IChemE** · Student Ambassador · Dec 2024–present
+
+[LinkedIn](https://www.linkedin.com/in/haidaralgifari/)
