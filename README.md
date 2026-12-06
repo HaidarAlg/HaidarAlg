@@ -2,7 +2,6 @@
 
 <br><br>
 
-<p align="center">
   <strong>The next generation of industrial plants is mine to design.</strong>
 </p>
 
