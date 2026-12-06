@@ -4,8 +4,6 @@ The next generation of industrial plants is mine to design.
 
 
 
-**Currently:** Process Engineering Intern at bp, plant-wide energy efficiency management.
-
 **Education**
 - University of Nottingham · BEng Chemical Engineering, final year
 
