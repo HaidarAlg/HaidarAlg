@@ -3,7 +3,7 @@
   <strong>The next generation of industrial plants is mine to design.</strong>
 </p>
 <br><br>
-### Education
+### **Education**
 
 **University of Nottingham** · BEng Chemical Engineering, final year
 
